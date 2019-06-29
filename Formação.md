@@ -1,5 +1,5 @@
 
-Roteiro de cursos - Foco em Gestão de Operação de Banco de Dados <br.
+Roteiro de cursos - Foco em Gestão de Operação de Banco de Dados.<br>
 
 Roteiro de Cursos - Trilha de Capability <br>
 
