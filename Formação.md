@@ -15,6 +15,6 @@ Roteiro de Cursos - Trilha de Capability <br>
 [**ITIL® v3 Service Capability – OSA**](http://www.tiexames.com.br/novosite2015/curso_itil_capability_osa.php) <br>
   Operational Support And Analysis (Suporte Operacional e Análises)
 
-Após os cursos acima você está hapto a gerenciar uma operação de serviços de TI: Service Desk, Help Sesk, Staf, Centros de Dados e Computação em Nuvem. Tabém está hapto para a Prova ITIL V3 ou V4
+Após os cursos acima você está hapto a gerenciar uma operação de serviços de TI: Service Desk, Help Desk, Staf, Centros de Dados e Computação em Nuvem. Tabém está hapto para a Prova ITIL V3 ou V4
 
 
