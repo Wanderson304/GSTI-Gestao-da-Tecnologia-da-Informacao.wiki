@@ -9,4 +9,5 @@
 - Gestão de Campanhas (Controle de campanhas e premiação)
 - Gestão de Subequipes (Planilha com organização sobre a divisão da equipe. Incluindo funções)
 - Gestão do Diário Equipe (Catalogar confraternizações e interatividade com a equipe)
-
+- Gestão de Talentos (Catalogar as habilidades dos analistas, incluindo hobby e estilo de vida)
+Deve ser usada para explorar melhor os analistas.
