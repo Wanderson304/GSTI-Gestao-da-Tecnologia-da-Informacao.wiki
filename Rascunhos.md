@@ -24,11 +24,12 @@ Gestão de CCMS <br>
 
 **Analista**
 
-Gestão de Backlog Equipe
-Gestão de Resultados Analistas
-Gestão de Problemas Analista
-Gestão de Plano Smart Analista
-Gestão de Beneficio Analista
+Gestão de Backlog Equipe <br>
+Gestão de Resultados Analistas <br>
+Gestão de Monitoria <br>
+Gestão de Problemas Analista <br>
+Gestão de Plano Smart Analista <br>
+Gestão de Beneficio Analista <br>
 
 **Planejamento interino**
 
