@@ -35,8 +35,19 @@ Deve ser usada para explorar melhor os analistas.
   Escolha uma agente para acompanhar o CCMS (Alessandro) - Alterne a cada semana <br>
   Escolha um agente para acompanhar o Backlog (Alessandro)- Alterne a cada semana <br>
   Escolha um agente para verificar problemas de Benefícios (Alessandro) - Alterne a cada semana <br>
+
   
 - Dê premiações a equipe
+  Realizar premiações a cada semana. <br>
+  
+  Premiações <br>
+  
+  1º Semana: 3 Caixas de Bom-Bom garoto.
+  2º Semana: 2 Pizzas e duas Coca-Cola de 2L cada.
+  3º Semana: 20 esfiha do habibs e duas Coca-Cola de 2L cada.
+  4º Semana: (Em analises)
+
+   
   
   
   
