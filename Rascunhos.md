@@ -20,8 +20,26 @@ Deve ser usada para explorar melhor os analistas.
 
 - Gestão de Folha de Ponto
 - Gestão de Reunião
+- Gestão diário de Bordo
 - Gestão de Feedback
 - Gestão de Ferramentas de Trabalho
+- Gestão de Beneficio Analista
+- Gestão de CCMS
+- Gestão de Backlog Equipe
+
+
+**Planejamento interino**
+
+- Dividir e conquistar 
+  Divida a equipe em duas e escolha um líder para cada equipe (Edna) 
+  Escolha uma agente para acompanhar o CCMS (Alessandro) - Alterne a cada semana
+  Escolha um agente para acompanhar o Backlog (Alessandro)- Alterne a cada semana
+  Escolha um agente para verificar problemas de Benefícios (Alessandro) - Alterne a cada semana
+  
+- Dê premiações a equipe
+  
+  
+  
 
 
  
