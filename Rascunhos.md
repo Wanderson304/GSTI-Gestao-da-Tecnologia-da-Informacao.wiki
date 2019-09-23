@@ -21,10 +21,10 @@ Gestão de Feedback <br>
 Gestão de Ferramentas de Trabalho <br>
 Gestão de PA (Abrir chamados, acompanhar concertos) <br>
 Gestão de CCMS <br>
+Gestão de Backlog Equipe <br>
 
 **Analista**
 
-Gestão de Backlog Equipe <br>
 Gestão de Resultados Analistas <br>
 Gestão de Monitoria <br>
 Gestão de Problemas Analista <br>
