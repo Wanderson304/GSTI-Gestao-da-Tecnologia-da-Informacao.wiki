@@ -36,6 +36,8 @@ Deve ser usada para explorar melhor os analistas.
   Escolha um agente para acompanhar o Backlog (Alessandro)- Alterne a cada semana <br>
   Escolha um agente para verificar problemas de Benefícios (Alessandro) - Alterne a cada semana <br>
 
+  Se possível deixe com que os membros preencha os relatórios a qual são responsáveis. 
+
   
 - **Dê premiações a equipe** <br>
   Realizar premiações a cada semana. <br>
