@@ -4,7 +4,7 @@
 **Adicionar a a Gestão 360**
 
 - Gestão de Tarefas Diárias.
-- Gestão de troca de Folga
+- Gestão de Troca de Folga
 - Gestão de Resultados Analistas
 - Gestão de Resultados Equipe.
 - Gestão de Campanhas (Controle de campanhas e premiação)
@@ -12,3 +12,18 @@
 - Gestão do Diário Equipe (Catalogar confraternizações e interatividade com a equipe)
 - Gestão de Talentos (Catalogar as habilidades dos analistas, incluindo hobby e estilo de vida)
 Deve ser usada para explorar melhor os analistas.
+
+- Gestão de Problemas Analista
+- Gestão de Problemas Equipe
+- Gestão de Plano Smart Analista
+- Gestão de Plano Smart Equipe
+
+- Gestão de Folha de Ponto
+- Gestão de Reunião
+- Gestão de Feedback
+- Gestão de Ferramentas de Trabalho
+
+
+ 
+
+
