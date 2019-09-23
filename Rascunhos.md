@@ -37,15 +37,14 @@ Deve ser usada para explorar melhor os analistas.
   Escolha um agente para verificar problemas de Benefícios (Alessandro) - Alterne a cada semana <br>
 
   
-- Dê premiações a equipe
+- Dê premiações a equipe <br>
   Realizar premiações a cada semana. <br>
   
   Premiações <br>
-  
-  1º Semana: 3 Caixas de Bom-Bom garoto.
-  2º Semana: 2 Pizzas e duas Coca-Cola de 2L cada.
-  3º Semana: 20 esfiha do habibs e duas Coca-Cola de 2L cada.
-  4º Semana: (Em analises)
+  1º Semana: 3 Caixas de Bom-Bom garoto. <br>
+  2º Semana: 2 Pizzas e duas Coca-Cola de 2L cada. <br>
+  3º Semana: 20 esfiha do habibs e duas Coca-Cola de 2L cada. <br>
+  4º Semana: (Em analises) <br>
 
    
   
