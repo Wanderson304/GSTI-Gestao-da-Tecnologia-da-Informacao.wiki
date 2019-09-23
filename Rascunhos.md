@@ -30,21 +30,31 @@ Deve ser usada para explorar melhor os analistas.
 
 **Planejamento interino**
 
-- Dividir e conquistar <br>
+- **Dividir e conquistar** <br>
   Divida a equipe em duas e escolha um líder para cada equipe (Edna) <br>
   Escolha uma agente para acompanhar o CCMS (Alessandro) - Alterne a cada semana <br>
   Escolha um agente para acompanhar o Backlog (Alessandro)- Alterne a cada semana <br>
   Escolha um agente para verificar problemas de Benefícios (Alessandro) - Alterne a cada semana <br>
 
   
-- Dê premiações a equipe <br>
+- **Dê premiações a equipe** <br>
   Realizar premiações a cada semana. <br>
+  Use CPE e Aderência como critério de avaliação. <br>
+  Analisar um critério para desempate. <br>
   
-  Premiações <br>
+  **Premiações** <br>
   1º Semana: 3 Caixas de Bom-Bom garoto. <br>
   2º Semana: 2 Pizzas e duas Coca-Cola de 2L cada. <br>
   3º Semana: 20 esfiha do habibs e duas Coca-Cola de 2L cada. <br>
   4º Semana: (Em analises) <br>
+
+- **Aplique feedback nos membros da equipe** <br>
+  Explique como chegou a ser interino <br>
+  Explique que sua posição é supervisionar resultados <br>
+  Arranque sorrisos <br>
+  Criei estratégia de engajamento <br>
+  Informa que é apenas interino e que cada um deles podem está na mesma posição <br>
+  Incentive os analistas a estudar <br>
 
    
   
