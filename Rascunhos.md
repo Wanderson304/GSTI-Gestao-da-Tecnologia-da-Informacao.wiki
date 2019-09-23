@@ -3,30 +3,32 @@
 
 **Adicionar a a Gestão 360**
 
-- Gestão de Tarefas (Organizar por dia, semanal e quinzena)
-- Gestão de Troca de Folga
-- Gestão de Resultados Analistas
-- Gestão de Resultados Equipe.
-- Gestão de Campanhas (Controle de campanhas e premiação)
-- Gestão de Subquipes (Planilha com organização sobre a divisão da equipe. Incluindo funções)
-- Gestão do Diário Equipe (Catalogar confraternizações e interatividade com a equipe)
-- Gestão de Talentos (Catalogar as habilidades dos analistas, incluindo hobby e estilo de vida)
-Deve ser usada para explorar melhor os analistas.
+**Equipe:** <br>
 
-- Gestão de Problemas Analista
-- Gestão de Problemas Equipe
-- Gestão de Plano Smart Analista
-- Gestão de Plano Smart Equipe
+Gestão de Tarefas (Organizar por dia, semanal e quinzena) <br>
+Gestão de Troca de Folga <br>
+Gestão de Resultados Equipe. <br>
+Gestão de Campanhas (Controle de campanhas e premiação) <br>
+Gestão de Subquipes (Planilha com organização sobre a divisão da equipe. Incluindo funções) <br>
+Gestão do Diário Equipe (Catalogar confraternizações e interatividade com a equipe) <br>
+Gestão de Talentos (Catalogar as habilidades dos analistas, incluindo hobby e estilo de vida) Deve ser usada para<br> explorar melhor os analistas. <br>
+Gestão de Problemas Equipe <br>
+Gestão de Plano Smart Equipe <br>
+Gestão de Folha de Ponto <br>
+Gestão de Reunião <br>
+Gestão diário de Bordo <br>
+Gestão de Feedback <br>
+Gestão de Ferramentas de Trabalho <br>
+Gestão de PA (Abrir chamados, acompanhar concertos) <br>
+Gestão de CCMS <br>
 
-- Gestão de Folha de Ponto
-- Gestão de Reunião
-- Gestão diário de Bordo
-- Gestão de Feedback
-- Gestão de Ferramentas de Trabalho
-- Gestão de Beneficio Analista
-- Gestão de CCMS
-- Gestão de Backlog Equipe
+**Analista**
 
+Gestão de Backlog Equipe
+Gestão de Resultados Analistas
+Gestão de Problemas Analista
+Gestão de Plano Smart Analista
+Gestão de Beneficio Analista
 
 **Planejamento interino**
 
@@ -38,7 +40,7 @@ Deve ser usada para explorar melhor os analistas.
 
   Se possível deixe com que os membros preencha os relatórios a qual são responsáveis. 
 
-  
+ 
 - **Dê premiações a equipe** <br>
   Realizar premiações a cada semana. <br>
   Use CPE e Aderência como critério de avaliação. <br>
