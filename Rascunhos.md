@@ -3,7 +3,7 @@
 
 **Adicionar a a Gestão 360**
 
-- Gestão de Tarefas Diárias.
+- Gestão de Tarefas (Organizar por dia, semanal e quinzena)
 - Gestão de Troca de Folga
 - Gestão de Resultados Analistas
 - Gestão de Resultados Equipe.
