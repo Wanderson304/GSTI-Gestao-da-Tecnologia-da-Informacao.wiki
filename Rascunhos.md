@@ -30,11 +30,11 @@ Deve ser usada para explorar melhor os analistas.
 
 **Planejamento interino**
 
-- Dividir e conquistar 
-  Divida a equipe em duas e escolha um líder para cada equipe (Edna) 
-  Escolha uma agente para acompanhar o CCMS (Alessandro) - Alterne a cada semana
-  Escolha um agente para acompanhar o Backlog (Alessandro)- Alterne a cada semana
-  Escolha um agente para verificar problemas de Benefícios (Alessandro) - Alterne a cada semana
+- Dividir e conquistar <br>
+  Divida a equipe em duas e escolha um líder para cada equipe (Edna) <br>
+  Escolha uma agente para acompanhar o CCMS (Alessandro) - Alterne a cada semana <br>
+  Escolha um agente para acompanhar o Backlog (Alessandro)- Alterne a cada semana <br>
+  Escolha um agente para verificar problemas de Benefícios (Alessandro) - Alterne a cada semana <br>
   
 - Dê premiações a equipe
   
