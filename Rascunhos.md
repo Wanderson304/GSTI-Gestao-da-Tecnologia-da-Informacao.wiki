@@ -5,7 +5,7 @@
 
 **Equipe:** <br>
 
-Gestão de Tarefas (Organizar por dia, semanal e quinzena) <br>
+Gestão de Tarefas (Organizar por dia, semanal e quinzena) - **OK** <br>
 Gestão de Troca de Folga <br>
 Gestão de Resultados Equipe. <br>
 Gestão de Campanhas (Controle de campanhas e premiação) <br>
