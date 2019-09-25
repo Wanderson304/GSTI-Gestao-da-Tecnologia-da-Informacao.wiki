@@ -18,7 +18,7 @@ Gestão de Folha de Ponto <br>
 Gestão de Reunião <br>
 Gestão diário de Bordo <br>
 Gestão de Feedback <br>
-Gestão de Ferramentas de Trabalho <br>
+Gestão de Ferramentas de Trabalho - **OK**<br>
 Gestão de PA (Abrir chamados, acompanhar concertos) <br>
 Gestão de CCMS <br>
 Gestão de Backlog Equipe <br>
@@ -27,7 +27,7 @@ Gestão de Backlog Equipe <br>
 
 Gestão de Resultados Analistas <br>
 Gestão de Monitoria <br>
-Gestão de Problemas Analista <br>
+Gestão de Problemas Analista - **OK**<br>
 Gestão de Plano Smart Analista <br>
 Gestão de Beneficio Analista <br>
 
