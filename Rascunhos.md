@@ -12,7 +12,7 @@ Gestão de Campanhas (Controle de campanhas e premiação) <br>
 Gestão de Subquipes (Planilha com organização sobre a divisão da equipe. Incluindo funções) <br>
 Gestão do Diário Equipe (Catalogar confraternizações e interatividade com a equipe) <br>
 Gestão de Talentos (Catalogar as habilidades dos analistas, incluindo hobby e estilo de vida) Deve ser usada para<br> explorar melhor os analistas. <br>
-Gestão de Problemas Equipe <br>
+Gestão de Problemas Equipe **OK**<br>
 Gestão de Plano Smart Equipe <br>
 Gestão de Folha de Ponto (Adicionar controle de assinatura da folha) <br>
 Gestão de Reunião <br>
@@ -29,7 +29,7 @@ Gestão de Resultados Analistas <br>
 Gestão de Monitoria <br>
 Gestão de Problemas Analista - **OK**<br>
 Gestão de Plano Smart Analista <br>
-Gestão de Beneficio Analista <br>
+Gestão de Beneficio Analista - **OK**<br>
 
 **Planejamento interino**
 
