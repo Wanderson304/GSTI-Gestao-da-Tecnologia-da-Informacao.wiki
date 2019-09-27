@@ -14,7 +14,7 @@ Gestão do Diário Equipe (Catalogar confraternizações e interatividade com a 
 Gestão de Talentos (Catalogar as habilidades dos analistas, incluindo hobby e estilo de vida) Deve ser usada para<br> explorar melhor os analistas. <br>
 Gestão de Problemas Equipe <br>
 Gestão de Plano Smart Equipe <br>
-Gestão de Folha de Ponto <br>
+Gestão de Folha de Ponto (Adicionar controle de assinatura da folha) <br>
 Gestão de Reunião <br>
 Gestão diário de Bordo <br>
 Gestão de Feedback <br>
@@ -30,7 +30,6 @@ Gestão de Monitoria <br>
 Gestão de Problemas Analista - **OK**<br>
 Gestão de Plano Smart Analista <br>
 Gestão de Beneficio Analista <br>
-Gestão de Assinatura de Folha de Ponto <br>
 
 **Planejamento interino**
 
