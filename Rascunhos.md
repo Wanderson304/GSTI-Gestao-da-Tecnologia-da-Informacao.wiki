@@ -30,6 +30,7 @@ Gestão de Monitoria <br>
 Gestão de Problemas Analista - **OK**<br>
 Gestão de Plano Smart Analista <br>
 Gestão de Beneficio Analista <br>
+Gestão de Assinatura de Folha de Ponto <br>
 
 **Planejamento interino**
 
