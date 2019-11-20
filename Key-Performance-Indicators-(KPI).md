@@ -15,3 +15,7 @@
 2 - [Indicadores de Desempenho: Ticket Médio](https://www.treasy.com.br/blog/indicador-de-ticket-medio/) <br>
 3 - [Indicadores de Desempenho: Margem de Contribuição](https://www.treasy.com.br/blog/indicador-de-margem-de-contribuicao/) <br>
 4 - [Indicadores de Desempenho: Ponto de Equilíbrio](https://www.treasy.com.br/blog/indicador-de-ponto-de-equilibrio/) <br>
+
+**Treinamentos**
+
+[Indicadores de Desempenho](https://www.udemy.com/course/estacio-indicadores-de-desempenho/) <br>
