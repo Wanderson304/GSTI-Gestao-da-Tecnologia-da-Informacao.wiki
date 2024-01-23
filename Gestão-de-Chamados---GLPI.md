@@ -20,4 +20,10 @@
 [Sincronização de usuários via LDAP](https://www.youtube.com/watch?v=iWFXBI_-0ek) <br>
 [Abertura de Chamado por e-mail usando Office365 com IMAP + oAuth no GLPi](https://www.youtube.com/watch?v=qzfbN45uJYE) <br>
 
+**Outros**
+
+1 - [Central de Serviços com GLPI ](https://www.udemy.com/course/central-de-servicos-com-glpi/) <br>
+2 - [Livro Central de Serviços com Software Livre: Estruturando uma Central de Serviços com o GLPI](https://www.linuxdescomplicado.com.br/2016/04/livro-central-de-servicos-com-software-livre-glpi.html) <br>
+3 - [Gerencie seus Contratos, Contatos e Fornecedores com a ferramenta GLPI](https://www.youtube.com/watch?v=SQG0sKrbmdI) <br>
+
 Associado a [GSTI-Gestao-de-Service-Desk](https://github.com/Wanderson304/GSTI-Gestao-de-Service-Desk/wiki/1.0-Forma%C3%A7%C3%A3o) <br> 
