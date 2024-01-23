@@ -37,7 +37,7 @@
 7 - [Aplicativo GLPI - Abrindo Chamados no Celular](https://www.youtube.com/watch?v=IaEobBC4CF8) <br>
 8 - [Envio de notificações por e mail GLPI](https://www.youtube.com/watch?v=RH1t4vm9inY) <br>
 
-*8erros do dia a dia**
+**Erros do dia a dia**
 
 1 - [GLPI no sincroniza usuarios usando la autenticación LDAP. SOLUCIONADO!](https://www.youtube.com/watch?v=_qVh9_A5hHQ) <br>
 
