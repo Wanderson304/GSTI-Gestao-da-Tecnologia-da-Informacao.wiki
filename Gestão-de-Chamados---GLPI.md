@@ -25,6 +25,7 @@
 [Como enviar notificações automáticas com WhatsApp e GLPI](https://www.youtube.com/watch?v=LB6RHOrl6uI) <br>
 [Abrindo Chamado por E mail GLPI](https://www.youtube.com/watch?v=dGmu9ueWKrM) <br>
 [Chat para GLPI](https://www.youtube.com/watch?v=HdT3YIZJGlA) <br>
+[Plugin Mais Relatórios GLPI](https://www.youtube.com/watch?v=qnNA09Yusok) <br>
 
 
 **Outros**
