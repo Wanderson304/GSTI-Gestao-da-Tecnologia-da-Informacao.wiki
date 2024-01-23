@@ -24,6 +24,7 @@
 [Configurações avançadas](https://www.youtube.com/watch?v=7n6mlUQjHoE&list=PLZivjNl-g2v_M5TzDKQcRq-c-cdWYok47) <br>
 [Como enviar notificações automáticas com WhatsApp e GLPI](https://www.youtube.com/watch?v=LB6RHOrl6uI) <br>
 [Abrindo Chamado por E mail GLPI](https://www.youtube.com/watch?v=dGmu9ueWKrM) <br>
+[Chat para GLPI](https://www.youtube.com/watch?v=HdT3YIZJGlA) <br>
 
 
 **Outros**
