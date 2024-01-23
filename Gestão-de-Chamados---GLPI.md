@@ -18,7 +18,6 @@
 [Abertura de Chamado por e-mail usando Office365 com IMAP + oAuth no GLPi](https://www.youtube.com/watch?v=qzfbN45uJYE) <br>
 [Abra Chamados no GLPI com o WhatsApp!](https://www.youtube.com/watch?v=DS7IG-bfbVo&t=209s) <br>
 [Sincronização de usuários via LDAP](https://www.youtube.com/watch?v=iWFXBI_-0ek) <br>
-
 [Abertura de Chamado por e-mail usando Office365 com IMAP + oAuth no GLPi](https://www.youtube.com/watch?v=qzfbN45uJYE) <br>
 
 Associado a [GSTI-Gestao-de-Service-Desk](https://github.com/Wanderson304/GSTI-Gestao-de-Service-Desk/wiki/1.0-Forma%C3%A7%C3%A3o) <br> 
