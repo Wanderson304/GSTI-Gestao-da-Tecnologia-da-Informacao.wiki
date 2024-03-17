@@ -26,7 +26,7 @@
 [Abrindo Chamado por E mail GLPI](https://www.youtube.com/watch?v=dGmu9ueWKrM) <br>
 [Chat para GLPI](https://www.youtube.com/watch?v=HdT3YIZJGlA) <br>
 [Plugin Mais Relatórios GLPI](https://www.youtube.com/watch?v=qnNA09Yusok) <br>
-
+[semana GLPI](https://www.youtube.com/watch?v=1ioNQAfibbU&list=PLFajyb7NamFCvMZ7AfdxL6pMxh8cAtXoF) <br>
 
 **Outros**
 
