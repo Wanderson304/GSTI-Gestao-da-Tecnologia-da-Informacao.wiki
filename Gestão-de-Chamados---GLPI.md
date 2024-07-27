@@ -38,6 +38,7 @@
 6 - [Fomação Administração GLPI](https://www.youtube.com/watch?v=wmqCCk4eUT8&list=PLBKHDVjHUN5AYOHE2Y28nCi2wi1Xh7hRL) <br>
 7 - [Aplicativo GLPI - Abrindo Chamados no Celular](https://www.youtube.com/watch?v=IaEobBC4CF8) <br>
 8 - [Envio de notificações por e mail GLPI](https://www.youtube.com/watch?v=RH1t4vm9inY) <br>
+9 - [Modelos de COnfigurações](https://ampcg.agtic.com.br/) <br>
 
 **Erros do dia a dia**
 
