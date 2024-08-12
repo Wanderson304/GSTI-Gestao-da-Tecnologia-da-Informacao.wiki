@@ -52,7 +52,7 @@
 
 **Séries**
 
-[GLPI Séries - Vários vidoes sobre GLPI](https://www.youtube.com/watch?v=wGBHDOYRSHo&list=PL-t5MAQ7SQDF0qs8hlwUbviTGwkTP1mHA) <br>
+[GLPI Séries - Vários vidoes sobre GLPI](https://www.youtube.com/watch?v=wGBHDOYRSHo&list=PL-t5MAQ7SQDF0qs8hlwUbviTGwkTP1mHA) - [[TOP]]<br>
 
 **sites e Blogs**
 
