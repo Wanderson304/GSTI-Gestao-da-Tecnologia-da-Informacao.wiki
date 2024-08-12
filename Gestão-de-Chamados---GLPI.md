@@ -28,6 +28,12 @@
 [Plugin Mais Relatórios GLPI](https://www.youtube.com/watch?v=qnNA09Yusok) <br>
 [semana GLPI](https://www.youtube.com/watch?v=1ioNQAfibbU&list=PLFajyb7NamFCvMZ7AfdxL6pMxh8cAtXoF) <br>
 
+**GLPI - base de conhecimento**
+
+[Base de Conhecimento no GLPI](https://www.youtube.com/watch?v=epmj1ksYZ-M) <br>
+[Como usar vídeos do Youtube na Base de Conhecimento do GLPi](https://www.youtube.com/watch?v=PMpl71paKR4) <br>
+[Uso da base de conhecimento do GLPI](https://www.youtube.com/watch?v=QOQ2yeVHQe8) <br>
+
 **Outros**
 
 1 - [Central de Serviços com GLPI ](https://www.udemy.com/course/central-de-servicos-com-glpi/) <br>
@@ -44,6 +50,9 @@
 
 1 - [GLPI no sincroniza usuarios usando la autenticación LDAP. SOLUCIONADO!](https://www.youtube.com/watch?v=_qVh9_A5hHQ) <br>
 
+**Séries**
+
+[GLPI Séries - Vários vidoes sobre GLPI](https://www.youtube.com/watch?v=wGBHDOYRSHo&list=PL-t5MAQ7SQDF0qs8hlwUbviTGwkTP1mHA) <br>
 
 **sites e Blogs**
 
