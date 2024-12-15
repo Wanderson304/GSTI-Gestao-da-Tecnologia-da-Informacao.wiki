@@ -11,7 +11,7 @@
 
 **Outros**
 
-[Exemplo de base de conhecimento(https://gsan.com.br/doku.php) <br>]
+[Exemplo de base de conhecimento(https://gsan.com.br/doku.php) <br>
 
 
 
