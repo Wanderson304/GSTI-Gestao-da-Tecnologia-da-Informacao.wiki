@@ -15,6 +15,10 @@
 2 - [Indicadores de Desempenho: Ticket Médio](https://www.treasy.com.br/blog/indicador-de-ticket-medio/) <br>
 3 - [Indicadores de Desempenho: Margem de Contribuição](https://www.treasy.com.br/blog/indicador-de-margem-de-contribuicao/) <br>
 4 - [Indicadores de Desempenho: Ponto de Equilíbrio](https://www.treasy.com.br/blog/indicador-de-ponto-de-equilibrio/) <br>
+5 - [Métricas de TI: como usá-las na gestão?](https://www.coopersystem.com.br/metricas-de-ti-como-usa-las-na-gestao/) <br>
+6 - [Indicadores de TI: 13 KPIs vitais para uma gestão otimizada](https://www.zendesk.com.br/blog/indicadores-de-ti/) <br>
+7 - [Metricas MTBF vs MTTF vs MTTR](https://www.manageengine.com/br/service-desk/it-incident-management/mttr-vs-mttf-vs-mtbf.html) <br>
+
 
 **Treinamentos**
 
