@@ -18,6 +18,7 @@
 5 - [Métricas de TI: como usá-las na gestão?](https://www.coopersystem.com.br/metricas-de-ti-como-usa-las-na-gestao/) <br>
 6 - [Indicadores de TI: 13 KPIs vitais para uma gestão otimizada](https://www.zendesk.com.br/blog/indicadores-de-ti/) <br>
 7 - [Metricas MTBF vs MTTF vs MTTR](https://www.manageengine.com/br/service-desk/it-incident-management/mttr-vs-mttf-vs-mtbf.html) <br>
+8 - [Tecnologia da Informação para concursos fiscais com prof. Victor Dalton | ITIL v3](https://www.youtube.com/watch?v=VRKvAM2dLZs) - [[Asista em 01:30:00]]<br>
 
 
 **Treinamentos**
