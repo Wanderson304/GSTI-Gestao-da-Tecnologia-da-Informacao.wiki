@@ -55,6 +55,7 @@
 7 - [Aplicativo GLPI - Abrindo Chamados no Celular](https://www.youtube.com/watch?v=IaEobBC4CF8) <br>
 8 - [Envio de notificações por e mail GLPI](https://www.youtube.com/watch?v=RH1t4vm9inY) <br>
 9 - [Modelos de COnfigurações](https://ampcg.agtic.com.br/) <br>
+10 - [Modelos de Chamados GLPI](https://www.youtube.com/watch?v=-m27fj6jqe4)  - [[TOP]] <br>
 
 **Erros do dia a dia**
 
