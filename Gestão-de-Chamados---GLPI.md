@@ -28,6 +28,16 @@
 [Plugin Mais Relatórios GLPI](https://www.youtube.com/watch?v=qnNA09Yusok) <br>
 [semana GLPI](https://www.youtube.com/watch?v=1ioNQAfibbU&list=PLFajyb7NamFCvMZ7AfdxL6pMxh8cAtXoF) <br>
 
+[Semana GLPI](https://www.youtube.com/watch?v=1ioNQAfibbU&list=PLFajyb7NamFCvMZ7AfdxL6pMxh8cAtXoF) <br>
+[Criando uma Central de Serviços Avançada com o GLPI](https://www.udemy.com/course/adminglpi/?couponCode=ST17MT91224A) - [[TOP]] <br>
+[GLPI 10 Avançado - Para Administradores](https://www.udemy.com/course/glpi-avancado-para-administradores/?couponCode=SYSADMINBR) <br>
+
+[GLPI  - Segredos do FormCreator DIA-1](https://www.youtube.com/watch?v=g3QrWdXqZ_E) <br>
+[GLPI  - Segredos do FormCreator DIA-2](https://www.youtube.com/watch?v=ZyrD_t5Uer4) <br>
+[GLPI  - Segredos do FormCreator DIA-3](https://www.youtube.com/watch?v=f1hVfytcXa4) <br>
+[GLPI  - Segredos do FormCreator DIA-4](https://www.youtube.com/watch?v=9-UzjpCjdBI) <br>
+[GLPI  - Segredos do FormCreator DIA-5](https://www.youtube.com/watch?v=5vRvmGuufag&t=1369s) <br>
+
 **GLPI - base de conhecimento**
 
 [Base de Conhecimento no GLPI](https://www.youtube.com/watch?v=epmj1ksYZ-M) <br>
