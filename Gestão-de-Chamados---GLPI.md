@@ -44,6 +44,11 @@
 [Como usar vídeos do Youtube na Base de Conhecimento do GLPi](https://www.youtube.com/watch?v=PMpl71paKR4) <br>
 [Uso da base de conhecimento do GLPI](https://www.youtube.com/watch?v=QOQ2yeVHQe8) <br>
 
+**LDAP**
+
+[GLPI 10.0.12 integrado con Active Directory](https://www.youtube.com/watch?v=gw1yT_DGNLk) <br>
+[Automatizando Usuários no GLPI com Active Directory](https://www.youtube.com/watch?v=fQdcWC2SlAU) <br>
+
 **Outros**
 
 1 - [Central de Serviços com GLPI ](https://www.udemy.com/course/central-de-servicos-com-glpi/) <br>
