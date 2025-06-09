@@ -61,6 +61,7 @@
 8 - [Envio de notificações por e mail GLPI](https://www.youtube.com/watch?v=RH1t4vm9inY) <br>
 9 - [Modelos de COnfigurações](https://ampcg.agtic.com.br/) <br>
 10 - [Modelos de Chamados GLPI](https://www.youtube.com/watch?v=-m27fj6jqe4)  - [[TOP]] <br>
+11 - [Programe Manutenções de PC's no GLPI com esse Plugin](https://www.youtube.com/watch?v=OZrs7BXCsb0) <br>
 
 **Erros do dia a dia**
 
