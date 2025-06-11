@@ -27,6 +27,7 @@
 [Chat para GLPI](https://www.youtube.com/watch?v=HdT3YIZJGlA) <br>
 [Plugin Mais Relatórios GLPI](https://www.youtube.com/watch?v=qnNA09Yusok) <br>
 [semana GLPI](https://www.youtube.com/watch?v=1ioNQAfibbU&list=PLFajyb7NamFCvMZ7AfdxL6pMxh8cAtXoF) <br>
+[ANETI - Treinamento Do Zero ao ITSM Básico com GLPI](https://www.youtube.com/watch?v=JEsQHAGs5f8) <br>
 
 [Semana GLPI](https://www.youtube.com/watch?v=1ioNQAfibbU&list=PLFajyb7NamFCvMZ7AfdxL6pMxh8cAtXoF) <br>
 [Criando uma Central de Serviços Avançada com o GLPI](https://www.udemy.com/course/adminglpi/?couponCode=ST17MT91224A) - [[TOP]] <br>
