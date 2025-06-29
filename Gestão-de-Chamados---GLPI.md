@@ -68,6 +68,7 @@
 9 - [Modelos de COnfigurações](https://ampcg.agtic.com.br/) <br>
 10 - [Modelos de Chamados GLPI](https://www.youtube.com/watch?v=-m27fj6jqe4)  - [[TOP]] <br>
 11 - [Programe Manutenções de PC's no GLPI com esse Plugin](https://www.youtube.com/watch?v=OZrs7BXCsb0) <br>
+12 - [Automatizando Usuários no GLPI com Active Directory](https://www.youtube.com/watch?v=fQdcWC2SlAU&t=31s) <br>
 
 **Erros do dia a dia**
 
