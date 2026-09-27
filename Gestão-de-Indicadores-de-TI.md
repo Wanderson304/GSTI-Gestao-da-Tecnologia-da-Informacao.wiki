@@ -1,5 +1,7 @@
 **Gestão de Indicadores de TI**
 
+Associado a [BI-Plataforma-Microsoft/KPI](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/14.5-%E2%80%90-KPI-%E2%80%90-Indicador%E2%80%90Chave-de-Desempenho) <br>
+
 [Indicadores de Desempenho – O Guia definitivo para sua empresa! Parte I](https://www.treasy.com.br/blog/indicadores-de-desempenho/) <br>
 [Key Performance Indicators (KPI) – O Guia definitivo para sua empresa! Parte II](https://www.treasy.com.br/blog/key-performance-indicators-kpi/) <br>
 
